@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  scroll-padding-top: 2rem;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* custom scroll bar */
+html::-webkit-scrollbar {
+  width: 0.5rem;
+  background-color: var(--text-color);
+}
+html::-webkit-scrollbar-thumb {
+  background-color: var(--main-color);
+  border-radius: 5rem;
+}
+/* custom scroll bar */
+:root {
+  --main-color: #ff2c1f;
+  --text-color: #020307;
+  --bg-color: #fff;
+}
+/* shadow to header */
+.navbar.shadow {
+  background-color: var(--bg-color) !important;
+  box-shadow: 0 0 4px rgb(14 55 54 / 15%);
+
+  a {
+    color: black !important;
+  }
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--text-color);
+  color: var(--bg-color);
+}
+.btn-red {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #e8180d;
+  --bs-btn-hover-border-color: #b02a37;
+  --bs-btn-focus-shadow-rgb: 225, 83, 97;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #e8180d;
+  --bs-btn-active-border-color: #a52834;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--main-color);
+  --bs-btn-disabled-border-color: #e8180d;
+}
+.text-red {
+  color: var(--main-color) !important;
+}
+
+/* start header */
+header {
+  li a::after {
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: var(--main-color);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: all 0.5s ease-in-out;
+  }
+  li a:hover::after {
+    width: 100%;
+  }
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-collapse {
+  transition: none;
+}
+
+nav.show {
+  display: block !important;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 70px;
+  height: fit-content;
+
+  background-color: var(--bg-color) !important;
+  a {
+    width: fit-content;
+    margin: 0 auto;
+    color: black !important;
+    transition: all 0.5s ease-in-out;
+  }
+
+  li a:hover::after {
+    width: 0;
+  }
+  li a:hover {
+    border-bottom: 3px solid var(--main-color);
+  }
+}
+
+/* start media query to header */
+
+@media (max-width: 350px) {
+  .navbar {
+    padding: 20px 5px !important ;
+  }
+}
+/* end media query to header */
+
+/* end header */
+
+/* start home */
+
+.home {
+  background-image: url(../img/home3.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  h2 {
+    font-size: 64px;
+  }
+}
+
+/* start media query to home */
+@media (max-width: 990px) {
+  .home {
+    h2 {
+      font-size: 48px;
+    }
+  }
+}
+@media (max-width: 775px) {
+  .home {
+    .home-text {
+      padding-left: 50px;
+    }
+    h2 {
+      font-size: 38px;
+    }
+  }
+}
+@media (max-width: 375px) {
+  .home {
+    h2 {
+      font-size: 28px;
+    }
+  }
+}
+/* end media query to home */
+
+/* end home */
+
+/* start media query to movies and coming */
+
+@media (max-width: 330px) {
+  .movies,
+  .coming {
+    .box {
+      width: 100% !important;
+    }
+  }
+}
+/* end media query to movies and coming */
+
+/* start news */
+.news {
+  input {
+    outline: none;
+  }
+  input::placeholder {
+    color: black;
+    font-size: 15px;
+  }
+}
+
+/* start news media query*/
+
+@media (max-width: 990px) {
+  .news {
+    form {
+      width: 75% !important;
+    }
+  }
+}
+
+@media (max-width: 770px) {
+  .news {
+    form {
+      width: 90% !important;
+    }
+  }
+}
+@media (max-width: 500px) {
+  .news {
+    form {
+      width: 100% !important;
+    }
+  }
+}
+@media (max-width: 450px) {
+  .news {
+    form {
+      width: fit-content !important;
+    }
+    input[type="email"] {
+      display: none;
+    }
+  }
+}
+/* end news media query*/
+
+/* end news */
+
+/* start footer */
+.social-icons a {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+}
+.social-icons a:hover {
+  color: white !important;
+  background-color: var(--main-color) !important;
+  border-color: #cd0c02 !important;
+}
+/* end footer */
